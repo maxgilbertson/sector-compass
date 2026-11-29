@@ -1,5 +1,5 @@
 {
- "generated": 1795360471.0545523,
+ "generated": 1795968712.7303412,
  "indices": {
   "eu-resources": {
    "kind": "fund",
@@ -59,7 +59,7 @@
      "w": 0.02704
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.842920297
   },
   "eu-autos": {
@@ -120,7 +120,7 @@
      "w": 0.02396
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.941642109
   },
   "eu-banks": {
@@ -181,7 +181,7 @@
      "w": 0.02992
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.5698507
   },
   "eu-chem": {
@@ -242,7 +242,7 @@
      "w": 0.02654
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.853929688
   },
   "eu-build": {
@@ -303,7 +303,7 @@
      "w": 0.03584
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.727057308
   },
   "eu-travel": {
@@ -364,7 +364,7 @@
      "w": 0.03662
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.908557094
   },
   "eu-energy": {
@@ -425,7 +425,7 @@
      "w": 0.01374
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.879462003
   },
   "us-chips": {
@@ -486,7 +486,7 @@
      "w": 0.03989
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.604929396
   },
   "us-banks": {
@@ -547,7 +547,7 @@
      "w": 0.04087
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.591631297
   },
   "uk-mining": {
@@ -1060,7 +1060,7 @@
    "basis": "estimated",
    "index": "HGX",
    "count": 20,
-   "membersAsOf": "2026-11-20",
+   "membersAsOf": "2026-11-27",
    "caps": [
     0.15,
     2,
@@ -1095,38 +1095,38 @@
     {
      "sym": "WY",
      "name": "Weyerhaeuser",
-     "w": 0.07824
+     "w": 0.0773
     },
     {
      "sym": "TOL",
      "name": "Toll Brothers",
-     "w": 0.07257
+     "w": 0.07337
     },
     {
      "sym": "LII",
      "name": "Lennox International",
-     "w": 0.06344
+     "w": 0.06168
     },
     {
      "sym": "OC",
      "name": "Owens Corning",
-     "w": 0.04705
+     "w": 0.04937
     },
     {
      "sym": "AWI",
      "name": "Armstrong World Industries",
-     "w": 0.03858
+     "w": 0.04001
     }
    ],
-   "asOf": "2026-11-22",
-   "topShare": 0.8398810203994798
+   "asOf": "2026-11-29",
+   "topShare": 0.8417289212108554
   },
   "us-oilserv": {
    "kind": "capped",
    "basis": "estimated",
    "index": "OSX",
    "count": 15,
-   "membersAsOf": "2026-11-20",
+   "membersAsOf": "2026-11-27",
    "caps": [
     0.15,
     2,
@@ -1166,33 +1166,33 @@
     {
      "sym": "GLNG",
      "name": "Golar LNG",
-     "w": 0.07363
-    },
-    {
-     "sym": "USAC",
-     "name": "USA Compression Partners, LP",
-     "w": 0.06326
+     "w": 0.07065
     },
     {
      "sym": "TDW",
      "name": "Tidewater",
-     "w": 0.06324
+     "w": 0.06645
     },
     {
      "sym": "HP",
      "name": "Helmerich & Payne",
-     "w": 0.0586
+     "w": 0.06194
+    },
+    {
+     "sym": "USAC",
+     "name": "USA Compression Partners, LP",
+     "w": 0.05938
     }
    ],
-   "asOf": "2026-11-22",
-   "topShare": 0.8787217447157822
+   "asOf": "2026-11-29",
+   "topShare": 0.8784085926410249
   },
   "us-gold": {
    "kind": "capped",
    "basis": "estimated",
    "index": "XAU",
    "count": 30,
-   "membersAsOf": "2026-11-20",
+   "membersAsOf": "2026-11-27",
    "caps": [
     0.08,
     5,
@@ -1250,7 +1250,7 @@
      "w": 0.04
     }
    ],
-   "asOf": "2026-11-22",
+   "asOf": "2026-11-29",
    "topShare": 0.6
   },
   "us-transport": {
@@ -1261,56 +1261,56 @@
     {
      "sym": "NSC",
      "name": "Norfolk Southern",
-     "w": 0.10093
+     "w": 0.1018
     },
     {
      "sym": "FDX",
      "name": "FedEx",
-     "w": 0.09865
+     "w": 0.09689
     },
     {
      "sym": "UNP",
      "name": "Union Pacific",
-     "w": 0.09323
+     "w": 0.09262
     },
     {
      "sym": "R",
      "name": "Ryder",
-     "w": 0.0896
+     "w": 0.08817
     },
     {
      "sym": "JBHT",
      "name": "J.B. Hunt",
-     "w": 0.07092
-    },
-    {
-     "sym": "MATX",
-     "name": "Matson",
-     "w": 0.06492
+     "w": 0.072
     },
     {
      "sym": "EXPD",
      "name": "Expeditors International",
-     "w": 0.06249
+     "w": 0.06202
+    },
+    {
+     "sym": "MATX",
+     "name": "Matson",
+     "w": 0.058
     },
     {
      "sym": "ODFL",
      "name": "Old Dominion Freight Line",
-     "w": 0.05455
+     "w": 0.05473
     },
     {
      "sym": "LSTR",
      "name": "Landstar System",
-     "w": 0.04752
+     "w": 0.04784
     },
     {
      "sym": "CHRW",
      "name": "C.H. Robinson",
-     "w": 0.04348
+     "w": 0.0457
     }
    ],
-   "asOf": "2026-11-22",
-   "topShare": 0.7262832526103147
+   "asOf": "2026-11-29",
+   "topShare": 0.7197692857809148
   }
  },
  "errors": [
