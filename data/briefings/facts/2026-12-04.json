@@ -1,0 +1,2091 @@
+{
+ "generated": "2026-12-05 14:25 UTC",
+ "weekEnding": "2026-12-04",
+ "worldStocks": {
+  "name": "MSCI ACWI (all world stocks)",
+  "weekUsd": 0.005312778318616873,
+  "weekGbp": 0.014497178494947915,
+  "yearGbp": 0.10412886258676624
+ },
+ "usMarket": {
+  "name": "S&P 500",
+  "weekUsd": -0.0003295355363097663,
+  "weekGbp": 0.008803317231611096
+ },
+ "economicRead": {
+  "phase": "Contraction",
+  "notes": [
+   "The 10-year US interest rate (5.02%) is 0.80% above the 3-month rate (4.22%), but the gap has shrunk by 0.22% in 3 months: a shrinking gap often comes late in an expansion.",
+   "Copper and gold have moved about the same over 3 months (+1.4% for copper vs gold): no strong growth signal.",
+   "Fear gauge (VIX) at 21.7: normal (16 to 25).",
+   "The US stock market (S&P 500) is below its 200-day (about 10-month) average price: a broad downtrend."
+  ],
+  "sectorsThatUsuallyDoWell": [
+   "staples",
+   "health",
+   "util"
+  ]
+ },
+ "todaysConditions": [
+  {
+   "rule": "Strong dollar",
+   "note": "The US dollar has risen 5.8% against major currencies over 3 months. Gains made abroad shrink when converted back to dollars, and countries that borrowed in dollars find the debt harder to repay."
+  },
+  {
+   "rule": "Metals falling",
+   "note": "Copper, a gauge of demand for industrial metals, is down 14% over 3 months: bad for markets full of mining companies."
+  },
+  {
+   "rule": "Investors nervous",
+   "note": "The fear gauge (VIX) is at 21.7, and world stocks are 1.4% below their 200-day (about 10-month) average. Steadier markets then tend to hold up better, and emerging markets suffer most."
+  },
+  {
+   "rule": "Chip stocks falling behind",
+   "note": "Chip-maker shares did 15.8% worse than world stocks over 3 months: a drag on tech-heavy markets."
+  }
+ ],
+ "sectors": {
+  "count": 87,
+  "highestScores": [
+   {
+    "name": "Health Care",
+    "region": "United States",
+    "vs": "the whole US market (S&P 500)",
+    "score": 91,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 4.8,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnOwnCurrency": 0.006406097021214308,
+    "weekReturnGbp": 0.015600485607820902,
+    "yearReturnGbp": 0.23695145013829233,
+    "rotation": "Weakening",
+    "flags": []
+   },
+   {
+    "name": "Cybersecurity",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 90,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 12.4,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": 0.14105842168300575,
+    "weekReturnGbp": 0.15148297550876855,
+    "yearReturnGbp": 0.5363944991926919,
+    "rotation": "Leading",
+    "flags": [
+     "Far above trend",
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Financials ex Banks",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 89,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 0.8,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnOwnCurrency": 0.007978117164349152,
+    "weekReturnGbp": 0.008167382700628334,
+    "yearReturnGbp": 0.4211981964029303,
+    "rotation": "Weakening",
+    "flags": [
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Chemicals",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 88,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 3.8,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnOwnCurrency": 0.023830487835672765,
+    "weekReturnGbp": 0.019757392310933097,
+    "yearReturnGbp": 0.2447492898230883,
+    "rotation": "Weakening",
+    "flags": [
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Health Care",
+    "region": "Global",
+    "vs": "all world stocks (MSCI ACWI)",
+    "score": 87,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 5.2,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnOwnCurrency": 0.006817757587646689,
+    "weekReturnGbp": 0.016015907048938738,
+    "yearReturnGbp": 0.2034805080440163,
+    "rotation": "Weakening",
+    "flags": [
+     "Near 1-yr high"
+    ]
+   }
+  ],
+  "lowestScores": [
+   {
+    "name": "Uranium & Nuclear",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 1,
+    "signal": "Avoid",
+    "scoreChangeWeek": -0.9,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.03291052180991372,
+    "weekReturnGbp": 0.04234705119981319,
+    "yearReturnGbp": -0.3108283332093814,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "China Internet",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 4,
+    "signal": "Avoid",
+    "scoreChangeWeek": -2.4,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": -0.04794213392537339,
+    "weekReturnGbp": -0.03924426335052833,
+    "yearReturnGbp": -0.3880126083128659,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Solar",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 7,
+    "signal": "Avoid",
+    "scoreChangeWeek": 4.1,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.034278023997071694,
+    "weekReturnGbp": 0.043727046700097194,
+    "yearReturnGbp": -0.17685038547765675,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Robotics & AI",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 9,
+    "signal": "Avoid",
+    "scoreChangeWeek": -4.6,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.004296092866320711,
+    "weekReturnGbp": 0.013471204743280119,
+    "yearReturnGbp": -0.12478104040940008,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Lithium & Batteries",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 10,
+    "signal": "Avoid",
+    "scoreChangeWeek": -2.7,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.008503700711844475,
+    "weekReturnGbp": 0.017717252719151144,
+    "yearReturnGbp": -0.09434205948249641,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   }
+  ],
+  "biggestScoreRises": [
+   {
+    "name": "Gold Miners",
+    "region": "Canada",
+    "vs": "Canada's 60 biggest companies (S&P/TSX 60)",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": 14.5,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.0531620870948184,
+    "weekReturnGbp": 0.060713656554669315,
+    "yearReturnGbp": 0.0980310058107714,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Cybersecurity",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 90,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 12.4,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": 0.14105842168300575,
+    "weekReturnGbp": 0.15148297550876855,
+    "yearReturnGbp": 0.5363944991926919,
+    "rotation": "Leading",
+    "flags": [
+     "Far above trend",
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Consumer Discretionary",
+    "region": "United States",
+    "vs": "the whole US market (S&P 500)",
+    "score": 54,
+    "signal": "Neutral",
+    "scoreChangeWeek": 9.1,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": -0.00016671851712601882,
+    "weekReturnGbp": 0.008967621724834673,
+    "yearReturnGbp": 0.030030842850823136,
+    "rotation": "Leading",
+    "flags": []
+   },
+   {
+    "name": "Trading Companies",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 71,
+    "signal": "Overweight",
+    "scoreChangeWeek": 8.2,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": 0.020740740740740726,
+    "weekReturnGbp": 0.020932402683007778,
+    "yearReturnGbp": 0.2585887444286903,
+    "rotation": "Weakening",
+    "flags": []
+   },
+   {
+    "name": "Gold Miners",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 32,
+    "signal": "Underweight",
+    "scoreChangeWeek": 7.2,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.046476378891648906,
+    "weekReturnGbp": 0.05603684409820242,
+    "yearReturnGbp": 0.047923201205935406,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   }
+  ],
+  "biggestScoreFalls": [
+   {
+    "name": "US Regional Banks",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 43,
+    "signal": "Neutral",
+    "scoreChangeWeek": -14.1,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": -0.050888394481458765,
+    "weekReturnGbp": -0.042217440540475715,
+    "yearReturnGbp": 0.07617612205629065,
+    "rotation": "Weakening",
+    "flags": []
+   },
+   {
+    "name": "Retail",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 62,
+    "signal": "Overweight",
+    "scoreChangeWeek": -10.9,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": -0.008029682580268482,
+    "weekReturnGbp": -0.011976029078601513,
+    "yearReturnGbp": 0.06416331568475675,
+    "rotation": "Weakening",
+    "flags": [
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Real Estate",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 28,
+    "signal": "Underweight",
+    "scoreChangeWeek": -7.2,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": -0.017214397496087663,
+    "weekReturnGbp": -0.017029862295434017,
+    "yearReturnGbp": 0.01652536513239866,
+    "rotation": "Weakening",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Copper Miners",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 21,
+    "signal": "Underweight",
+    "scoreChangeWeek": -6.9,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.035702638440892054,
+    "weekReturnGbp": 0.0451646762268163,
+    "yearReturnGbp": -0.015863372644369544,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Retail Trade",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 62,
+    "signal": "Overweight",
+    "scoreChangeWeek": -6.5,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": -0.02784503631961255,
+    "weekReturnGbp": -0.0276624972074887,
+    "yearReturnGbp": 0.09832607042222041,
+    "rotation": "Weakening",
+    "flags": []
+   }
+  ],
+  "signalChanges": [
+   {
+    "name": "Real Estate",
+    "region": "United States",
+    "vs": "the whole US market (S&P 500)",
+    "score": 62,
+    "signal": "Overweight",
+    "scoreChangeWeek": 1.8,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.004984155264921908,
+    "weekReturnGbp": 0.014165553185937485,
+    "yearReturnGbp": 0.13808444164620703,
+    "rotation": "Weakening",
+    "flags": []
+   },
+   {
+    "name": "Industrials",
+    "region": "Global",
+    "vs": "all world stocks (MSCI ACWI)",
+    "score": 42,
+    "signal": "Neutral",
+    "scoreChangeWeek": 2.6,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.033382610491363485,
+    "weekReturnGbp": 0.04282345281895039,
+    "yearReturnGbp": 0.12437229560903784,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Technology",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 38,
+    "signal": "Underweight",
+    "scoreChangeWeek": -6.3,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.024226068294886716,
+    "weekReturnGbp": 0.020151399036001605,
+    "yearReturnGbp": 0.07672780148306146,
+    "rotation": "Lagging",
+    "flags": []
+   },
+   {
+    "name": "Industrial Goods & Services",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 41,
+    "signal": "Neutral",
+    "scoreChangeWeek": 2.3,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.04220016600296428,
+    "weekReturnGbp": 0.03805399055452341,
+    "yearReturnGbp": 0.06318229830813471,
+    "rotation": "Improving",
+    "flags": []
+   },
+   {
+    "name": "Personal & Household Goods",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 39,
+    "signal": "Underweight",
+    "scoreChangeWeek": -3.8,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.011524700796242682,
+    "weekReturnGbp": 0.007500561272241635,
+    "yearReturnGbp": -0.06215795760871956,
+    "rotation": "Leading",
+    "flags": []
+   },
+   {
+    "name": "Telecommunications",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 37,
+    "signal": "Underweight",
+    "scoreChangeWeek": -3.9,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.009805793563512744,
+    "weekReturnGbp": 0.005788492352533536,
+    "yearReturnGbp": 0.09171745208540738,
+    "rotation": "Improving",
+    "flags": [
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Media",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 62,
+    "signal": "Overweight",
+    "scoreChangeWeek": 3.0,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.0162380187034743,
+    "weekReturnGbp": 0.01219512822967972,
+    "yearReturnGbp": 0.04411538113880442,
+    "rotation": "Weakening",
+    "flags": [
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Pharmaceuticals",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 77,
+    "signal": "Overweight",
+    "scoreChangeWeek": -4.7,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnOwnCurrency": 0.002828054298642524,
+    "weekReturnGbp": 0.003016352820466084,
+    "yearReturnGbp": 0.26345032056665607,
+    "rotation": "Leading",
+    "flags": [
+     "Far above trend",
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Energy Resources",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 39,
+    "signal": "Underweight",
+    "scoreChangeWeek": -6.1,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.017380109430318536,
+    "weekReturnGbp": 0.017571140355228554,
+    "yearReturnGbp": 0.13840091645083485,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Steel & Nonferrous",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 20,
+    "signal": "Avoid",
+    "scoreChangeWeek": -3.2,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.06306520704426455,
+    "weekReturnGbp": 0.06326481614597501,
+    "yearReturnGbp": 0.06492232700767331,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Materials",
+    "region": "Canada",
+    "vs": "Canada's 60 biggest companies (S&P/TSX 60)",
+    "score": 22,
+    "signal": "Underweight",
+    "scoreChangeWeek": 4.3,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.04387479217562995,
+    "weekReturnGbp": 0.051359768227366764,
+    "yearReturnGbp": 0.06099903865152356,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Gold Miners",
+    "region": "Canada",
+    "vs": "Canada's 60 biggest companies (S&P/TSX 60)",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": 14.5,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.0531620870948184,
+    "weekReturnGbp": 0.060713656554669315,
+    "yearReturnGbp": 0.0980310058107714,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Semiconductors",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 38,
+    "signal": "Underweight",
+    "scoreChangeWeek": -6.0,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.0016588702573654412,
+    "weekReturnGbp": 0.010809888828920755,
+    "yearReturnGbp": 0.23505618469620648,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Cybersecurity",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 90,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 12.4,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": 0.14105842168300575,
+    "weekReturnGbp": 0.15148297550876855,
+    "yearReturnGbp": 0.5363944991926919,
+    "rotation": "Leading",
+    "flags": [
+     "Far above trend",
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Cloud Computing",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 64,
+    "signal": "Overweight",
+    "scoreChangeWeek": 3.9,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.05020496181654632,
+    "weekReturnGbp": 0.0597994908472268,
+    "yearReturnGbp": 0.19460769804254263,
+    "rotation": "Improving",
+    "flags": []
+   },
+   {
+    "name": "Biotech",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 84,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 4.3,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": 0.037791798107255525,
+    "weekReturnGbp": 0.047272922170428,
+    "yearReturnGbp": 0.3800476825912802,
+    "rotation": "Leading",
+    "flags": []
+   },
+   {
+    "name": "US Infrastructure",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 42,
+    "signal": "Neutral",
+    "scoreChangeWeek": 2.4,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.03575527323553662,
+    "weekReturnGbp": 0.04521779188575259,
+    "yearReturnGbp": 0.14595077870944717,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ]
+   }
+  ],
+  "bestWeekGbp": [
+   {
+    "name": "Cybersecurity",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 90,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 12.4,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": 0.14105842168300575,
+    "weekReturnGbp": 0.15148297550876855,
+    "yearReturnGbp": 0.5363944991926919,
+    "rotation": "Leading",
+    "flags": [
+     "Far above trend",
+     "Near 1-yr high"
+    ]
+   },
+   {
+    "name": "Steel & Nonferrous",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 20,
+    "signal": "Avoid",
+    "scoreChangeWeek": -3.2,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": 0.06306520704426455,
+    "weekReturnGbp": 0.06326481614597501,
+    "yearReturnGbp": 0.06492232700767331,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Gold Miners",
+    "region": "Canada",
+    "vs": "Canada's 60 biggest companies (S&P/TSX 60)",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": 14.5,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": 0.0531620870948184,
+    "weekReturnGbp": 0.060713656554669315,
+    "yearReturnGbp": 0.0980310058107714,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Cloud Computing",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 64,
+    "signal": "Overweight",
+    "scoreChangeWeek": 3.9,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": 0.05020496181654632,
+    "weekReturnGbp": 0.0597994908472268,
+    "yearReturnGbp": 0.19460769804254263,
+    "rotation": "Improving",
+    "flags": []
+   },
+   {
+    "name": "Utilities",
+    "region": "Canada",
+    "vs": "Canada's 60 biggest companies (S&P/TSX 60)",
+    "score": null,
+    "signal": null,
+    "scoreChangeWeek": null,
+    "signalWeekAgo": null,
+    "weekReturnOwnCurrency": 0.04881262268176623,
+    "weekReturnGbp": 0.056333004840981804,
+    "yearReturnGbp": null,
+    "rotation": "Leading",
+    "flags": [
+     "Rose fast",
+     "Near 1-yr high"
+    ]
+   }
+  ],
+  "worstWeekGbp": [
+   {
+    "name": "US Regional Banks",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 43,
+    "signal": "Neutral",
+    "scoreChangeWeek": -14.1,
+    "signalWeekAgo": "Neutral",
+    "weekReturnOwnCurrency": -0.050888394481458765,
+    "weekReturnGbp": -0.042217440540475715,
+    "yearReturnGbp": 0.07617612205629065,
+    "rotation": "Weakening",
+    "flags": []
+   },
+   {
+    "name": "China Internet",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 4,
+    "signal": "Avoid",
+    "scoreChangeWeek": -2.4,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": -0.04794213392537339,
+    "weekReturnGbp": -0.03924426335052833,
+    "yearReturnGbp": -0.3880126083128659,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ]
+   },
+   {
+    "name": "Retail Trade",
+    "region": "Japan",
+    "vs": "the whole Japanese market (TOPIX)",
+    "score": 62,
+    "signal": "Overweight",
+    "scoreChangeWeek": -6.5,
+    "signalWeekAgo": "Overweight",
+    "weekReturnOwnCurrency": -0.02784503631961255,
+    "weekReturnGbp": -0.0276624972074887,
+    "yearReturnGbp": 0.09832607042222041,
+    "rotation": "Weakening",
+    "flags": []
+   },
+   {
+    "name": "Homebuilders",
+    "region": "Themes & Industries",
+    "vs": "the whole US market (S&P 500)",
+    "score": 37,
+    "signal": "Underweight",
+    "scoreChangeWeek": -2.8,
+    "signalWeekAgo": "Underweight",
+    "weekReturnOwnCurrency": -0.034444322925816784,
+    "weekReturnGbp": -0.025623138194026618,
+    "yearReturnGbp": -0.06871853169456743,
+    "rotation": "Leading",
+    "flags": [
+     "Big fall this year"
+    ]
+   },
+   {
+    "name": "Automobiles & Parts",
+    "region": "Europe",
+    "vs": "the whole European market (STOXX Europe 600)",
+    "score": 12,
+    "signal": "Avoid",
+    "scoreChangeWeek": -4.3,
+    "signalWeekAgo": "Avoid",
+    "weekReturnOwnCurrency": -0.017326760021059262,
+    "weekReturnGbp": -0.02123612004070552,
+    "yearReturnGbp": -0.2383338508171623,
+    "rotation": "Improving",
+    "flags": [
+     "Downtrend"
+    ]
+   }
+  ]
+ },
+ "countries": {
+  "count": 36,
+  "highestScores": [
+   {
+    "name": "Poland",
+    "index": "MSCI Poland (via EPOL)",
+    "score": 87,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": -1.5,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": 0.009748994214081153,
+    "weekReturnGbp": 0.018973923052666875,
+    "weekReturnLocalIndex": 0.01655870482600008,
+    "yearReturnGbp": 0.30643148406929677,
+    "currencyWeekVsUsd": -0.006698787369180281,
+    "currency": "PLN",
+    "valueScore": 68.0,
+    "rotation": "Lagging",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "United Kingdom",
+    "index": "FTSE 100",
+    "score": 85,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 2.7,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": 0.01729290872701572,
+    "weekReturnGbp": 0.026586757737787847,
+    "weekReturnLocalIndex": 0.025933768308379346,
+    "yearReturnGbp": 0.15373647782533273,
+    "currencyWeekVsUsd": -0.009053154972748834,
+    "currency": "GBP",
+    "valueScore": 47.4,
+    "rotation": "Leading",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Metals falling"
+    ]
+   },
+   {
+    "name": "Switzerland",
+    "index": "SMI",
+    "score": 85,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 3.0,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": -0.0067155831250134135,
+    "weekReturnGbp": 0.002358927584729331,
+    "weekReturnLocalIndex": 0.019855569525123906,
+    "yearReturnGbp": 0.13440334518589303,
+    "currencyWeekVsUsd": -0.020769755008270385,
+    "currency": "CHF",
+    "valueScore": 12.6,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [
+     "Investors nervous"
+    ],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Canada",
+    "index": "S&P/TSX Composite",
+    "score": 83,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 3.7,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.018694816231236366,
+    "weekReturnGbp": 0.028001472877409617,
+    "weekReturnLocalIndex": 0.01776502200803809,
+    "yearReturnGbp": 0.15710408002896847,
+    "currencyWeekVsUsd": 0.0012997424517084966,
+    "currency": "CAD",
+    "valueScore": 22.3,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Metals falling"
+    ]
+   },
+   {
+    "name": "Norway",
+    "index": "Oslo B\u00f8rs Benchmark",
+    "score": 80,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": -1.4,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": 0.00342266463230656,
+    "weekReturnGbp": 0.012589796988265567,
+    "weekReturnLocalIndex": 0.0261052505634376,
+    "yearReturnGbp": 0.3249654018703738,
+    "currencyWeekVsUsd": -0.010469222836171577,
+    "currency": "NOK",
+    "valueScore": 81.7,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   }
+  ],
+  "lowestScores": [
+   {
+    "name": "Argentina",
+    "index": "S&P Merval",
+    "score": 3,
+    "signal": "Avoid",
+    "scoreChangeWeek": -3.2,
+    "signalWeekAgo": "Avoid",
+    "weekReturnUsd": -0.008305911726279702,
+    "weekReturnGbp": 0.0007540699586652266,
+    "weekReturnLocalIndex": 0.0039335626798067125,
+    "yearReturnGbp": -0.24742781452625928,
+    "currencyWeekVsUsd": -0.012191518304673021,
+    "currency": "ARS",
+    "valueScore": 40.6,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Turkey",
+    "index": "BIST 100",
+    "score": 9,
+    "signal": "Avoid",
+    "scoreChangeWeek": 0.1,
+    "signalWeekAgo": "Avoid",
+    "weekReturnUsd": -0.018175668162671688,
+    "weekReturnGbp": -0.0092058552239217,
+    "weekReturnLocalIndex": -0.004968570647718051,
+    "yearReturnGbp": -0.10357415590048269,
+    "currencyWeekVsUsd": -0.003701368486136669,
+    "currency": "TRY",
+    "valueScore": 59.4,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "China",
+    "index": "Shanghai Composite",
+    "score": 10,
+    "signal": "Avoid",
+    "scoreChangeWeek": -2.9,
+    "signalWeekAgo": "Avoid",
+    "weekReturnUsd": -0.029381155014617688,
+    "weekReturnGbp": -0.02051371387262446,
+    "weekReturnLocalIndex": 0.0033833309944759637,
+    "yearReturnGbp": -0.21937520510987496,
+    "currencyWeekVsUsd": -0.0007946809511829578,
+    "currency": "CNY",
+    "valueScore": 63.4,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Indonesia",
+    "index": "Jakarta Composite",
+    "score": 12,
+    "signal": "Avoid",
+    "scoreChangeWeek": 6.1,
+    "signalWeekAgo": "Avoid",
+    "weekReturnUsd": -0.001855262844768113,
+    "weekReturnGbp": 0.007263651086938827,
+    "weekReturnLocalIndex": 0.013530495483464966,
+    "yearReturnGbp": -0.40172852403883674,
+    "currencyWeekVsUsd": -0.0027228048573370023,
+    "currency": "IDR",
+    "valueScore": 81.1,
+    "rotation": "Leading",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Metals falling",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Vietnam",
+    "index": "Vietnam equities (via VNM)",
+    "score": 16,
+    "signal": "Avoid",
+    "scoreChangeWeek": -6.6,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.017945535281583047,
+    "weekReturnGbp": -0.008973619880276895,
+    "weekReturnLocalIndex": -0.008514770238014169,
+    "yearReturnGbp": -0.13400718512048226,
+    "currencyWeekVsUsd": -0.009511755455835491,
+    "currency": "VND",
+    "valueScore": 38.9,
+    "rotation": "Lagging",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   }
+  ],
+  "biggestScoreRises": [
+   {
+    "name": "Saudi Arabia",
+    "index": "MSCI Saudi Arabia (via KSA)",
+    "score": 38,
+    "signal": "Underweight",
+    "scoreChangeWeek": 11.9,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": 0.02206299256319877,
+    "weekReturnGbp": 0.03140042040811175,
+    "weekReturnLocalIndex": 0.055974301697801376,
+    "yearReturnGbp": 0.0071462039777887565,
+    "currencyWeekVsUsd": -0.032113763639966986,
+    "currency": "SAR",
+    "valueScore": 51.4,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Australia",
+    "index": "S&P/ASX 200",
+    "score": 80,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 10.7,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.02833575548829681,
+    "weekReturnGbp": 0.03773049043818011,
+    "weekReturnLocalIndex": 0.026083547989696365,
+    "yearReturnGbp": 0.15175146726365707,
+    "currencyWeekVsUsd": -0.009299281399669623,
+    "currency": "AUD",
+    "valueScore": 28.0,
+    "rotation": "Weakening",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Metals falling"
+    ]
+   },
+   {
+    "name": "Hong Kong",
+    "index": "Hang Seng",
+    "score": 68,
+    "signal": "Overweight",
+    "scoreChangeWeek": 10.4,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.008028542510861936,
+    "weekReturnGbp": 0.01723775353777035,
+    "weekReturnLocalIndex": -0.018605587982225336,
+    "yearReturnGbp": 0.08519244033395035,
+    "currencyWeekVsUsd": -0.000913922216365548,
+    "currency": "HKD",
+    "valueScore": 78.9,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "France",
+    "index": "CAC 40",
+    "score": 44,
+    "signal": "Neutral",
+    "scoreChangeWeek": 7.9,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": 0.014633020621783954,
+    "weekReturnGbp": 0.02390256925827483,
+    "weekReturnLocalIndex": 0.0234561119255694,
+    "yearReturnGbp": 0.005258857741670564,
+    "currencyWeekVsUsd": -0.012995429800164549,
+    "currency": "EUR",
+    "valueScore": 42.3,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "South Africa",
+    "index": "FTSE/JSE All Share",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": 7.5,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": 0.005722697080789763,
+    "weekReturnGbp": 0.014910842218920806,
+    "weekReturnLocalIndex": 0.00959764187143275,
+    "yearReturnGbp": 0.008293652420344522,
+    "currencyWeekVsUsd": -0.004092082792897966,
+    "currency": "ZAR",
+    "valueScore": 96.6,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Metals falling",
+     "Investors nervous"
+    ]
+   }
+  ],
+  "biggestScoreFalls": [
+   {
+    "name": "Brazil",
+    "index": "Ibovespa",
+    "score": 21,
+    "signal": "Underweight",
+    "scoreChangeWeek": -15.1,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.059480645996888626,
+    "weekReturnGbp": -0.05088818969170139,
+    "weekReturnLocalIndex": -0.03561427851370247,
+    "yearReturnGbp": -0.03138207783137692,
+    "currencyWeekVsUsd": -0.009310231451425288,
+    "currency": "BRL",
+    "valueScore": 88.6,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Metals falling",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Spain",
+    "index": "IBEX 35",
+    "score": 68,
+    "signal": "Overweight",
+    "scoreChangeWeek": -9.6,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": -0.01077139260769222,
+    "weekReturnGbp": -0.0017339352191954038,
+    "weekReturnLocalIndex": 0.00411110727156383,
+    "yearReturnGbp": 0.13902635231687488,
+    "currencyWeekVsUsd": -0.012995429800164549,
+    "currency": "EUR",
+    "valueScore": 44.0,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "United States",
+    "index": "S&P 500",
+    "score": 64,
+    "signal": "Overweight",
+    "scoreChangeWeek": -9.1,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": -0.0003295355363097663,
+    "weekReturnGbp": 0.008803317231611096,
+    "weekReturnLocalIndex": -5.758615106066234e-05,
+    "yearReturnGbp": 0.0952204414818334,
+    "currencyWeekVsUsd": null,
+    "currency": "USD",
+    "valueScore": 8.6,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [
+     "Investors nervous"
+    ],
+    "conditionsHurting": [
+     "Chip stocks falling behind"
+    ]
+   },
+   {
+    "name": "Netherlands",
+    "index": "AEX",
+    "score": 48,
+    "signal": "Neutral",
+    "scoreChangeWeek": -7.6,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.0034448969599940593,
+    "weekReturnGbp": 0.012612232427461123,
+    "weekReturnLocalIndex": 0.019805370060578253,
+    "yearReturnGbp": 0.10286408189592389,
+    "currencyWeekVsUsd": -0.012995429800164549,
+    "currency": "EUR",
+    "valueScore": 48.6,
+    "rotation": "Lagging",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Chip stocks falling behind"
+    ]
+   },
+   {
+    "name": "Vietnam",
+    "index": "Vietnam equities (via VNM)",
+    "score": 16,
+    "signal": "Avoid",
+    "scoreChangeWeek": -6.6,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.017945535281583047,
+    "weekReturnGbp": -0.008973619880276895,
+    "weekReturnLocalIndex": -0.008514770238014169,
+    "yearReturnGbp": -0.13400718512048226,
+    "currencyWeekVsUsd": -0.009511755455835491,
+    "currency": "VND",
+    "valueScore": 38.9,
+    "rotation": "Lagging",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   }
+  ],
+  "signalChanges": [
+   {
+    "name": "Canada",
+    "index": "S&P/TSX Composite",
+    "score": 83,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 3.7,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.018694816231236366,
+    "weekReturnGbp": 0.028001472877409617,
+    "weekReturnLocalIndex": 0.01776502200803809,
+    "yearReturnGbp": 0.15710408002896847,
+    "currencyWeekVsUsd": 0.0012997424517084966,
+    "currency": "CAD",
+    "valueScore": 22.3,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Metals falling"
+    ]
+   },
+   {
+    "name": "France",
+    "index": "CAC 40",
+    "score": 44,
+    "signal": "Neutral",
+    "scoreChangeWeek": 7.9,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": 0.014633020621783954,
+    "weekReturnGbp": 0.02390256925827483,
+    "weekReturnLocalIndex": 0.0234561119255694,
+    "yearReturnGbp": 0.005258857741670564,
+    "currencyWeekVsUsd": -0.012995429800164549,
+    "currency": "EUR",
+    "valueScore": 42.3,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Hong Kong",
+    "index": "Hang Seng",
+    "score": 68,
+    "signal": "Overweight",
+    "scoreChangeWeek": 10.4,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.008028542510861936,
+    "weekReturnGbp": 0.01723775353777035,
+    "weekReturnLocalIndex": -0.018605587982225336,
+    "yearReturnGbp": 0.08519244033395035,
+    "currencyWeekVsUsd": -0.000913922216365548,
+    "currency": "HKD",
+    "valueScore": 78.9,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Australia",
+    "index": "S&P/ASX 200",
+    "score": 80,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 10.7,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.02833575548829681,
+    "weekReturnGbp": 0.03773049043818011,
+    "weekReturnLocalIndex": 0.026083547989696365,
+    "yearReturnGbp": 0.15175146726365707,
+    "currencyWeekVsUsd": -0.009299281399669623,
+    "currency": "AUD",
+    "valueScore": 28.0,
+    "rotation": "Weakening",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Metals falling"
+    ]
+   },
+   {
+    "name": "Philippines",
+    "index": "MSCI Philippines (via EPHE)",
+    "score": 17,
+    "signal": "Avoid",
+    "scoreChangeWeek": -4.4,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.008321736835436022,
+    "weekReturnGbp": 0.000738100273473874,
+    "weekReturnLocalIndex": -0.0009318721065492142,
+    "yearReturnGbp": -0.09086614236966983,
+    "currencyWeekVsUsd": -0.007712728245755196,
+    "currency": "PHP",
+    "valueScore": 78.9,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Vietnam",
+    "index": "Vietnam equities (via VNM)",
+    "score": 16,
+    "signal": "Avoid",
+    "scoreChangeWeek": -6.6,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.017945535281583047,
+    "weekReturnGbp": -0.008973619880276895,
+    "weekReturnLocalIndex": -0.008514770238014169,
+    "yearReturnGbp": -0.13400718512048226,
+    "currencyWeekVsUsd": -0.009511755455835491,
+    "currency": "VND",
+    "valueScore": 38.9,
+    "rotation": "Lagging",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   }
+  ],
+  "bestWeekGbp": [
+   {
+    "name": "South Korea",
+    "index": "KOSPI",
+    "score": 49,
+    "signal": "Neutral",
+    "scoreChangeWeek": 0.4,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.08994552726888005,
+    "weekReturnGbp": 0.09990312067536422,
+    "weekReturnLocalIndex": 0.06629190927112338,
+    "yearReturnGbp": 0.6569457581246303,
+    "currencyWeekVsUsd": 0.006630355109340735,
+    "currency": "KRW",
+    "valueScore": 57.1,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous",
+     "Chip stocks falling behind"
+    ]
+   },
+   {
+    "name": "Israel",
+    "index": "TA-125",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": -1.6,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": 0.04692405102095831,
+    "weekReturnGbp": 0.05648860609891515,
+    "weekReturnLocalIndex": 0.06235612081590158,
+    "yearReturnGbp": 0.09284897697531647,
+    "currencyWeekVsUsd": 0.010496125908268095,
+    "currency": "ILS",
+    "valueScore": 25.1,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Chip stocks falling behind"
+    ]
+   },
+   {
+    "name": "Belgium",
+    "index": "BEL 20",
+    "score": 79,
+    "signal": "Overweight",
+    "scoreChangeWeek": 5.5,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.04256123523205635,
+    "weekReturnGbp": 0.05208593222110314,
+    "weekReturnLocalIndex": 0.04980177424976673,
+    "yearReturnGbp": 0.18318743525998538,
+    "currencyWeekVsUsd": -0.012995429800164549,
+    "currency": "EUR",
+    "valueScore": 39.4,
+    "rotation": "Leading",
+    "flags": [
+     "Near 1-yr high"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Taiwan",
+    "index": "TAIEX",
+    "score": 55,
+    "signal": "Neutral",
+    "scoreChangeWeek": -0.8,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.03633634179123302,
+    "weekReturnGbp": 0.04580416900437623,
+    "weekReturnLocalIndex": 0.042113019866701906,
+    "yearReturnGbp": 0.4747415762983529,
+    "currencyWeekVsUsd": -0.003665362588177068,
+    "currency": "TWD",
+    "valueScore": 2.3,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous",
+     "Chip stocks falling behind"
+    ]
+   },
+   {
+    "name": "Australia",
+    "index": "S&P/ASX 200",
+    "score": 80,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 10.7,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.02833575548829681,
+    "weekReturnGbp": 0.03773049043818011,
+    "weekReturnLocalIndex": 0.026083547989696365,
+    "yearReturnGbp": 0.15175146726365707,
+    "currencyWeekVsUsd": -0.009299281399669623,
+    "currency": "AUD",
+    "valueScore": 28.0,
+    "rotation": "Weakening",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Metals falling"
+    ]
+   }
+  ],
+  "worstWeekGbp": [
+   {
+    "name": "Brazil",
+    "index": "Ibovespa",
+    "score": 21,
+    "signal": "Underweight",
+    "scoreChangeWeek": -15.1,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.059480645996888626,
+    "weekReturnGbp": -0.05088818969170139,
+    "weekReturnLocalIndex": -0.03561427851370247,
+    "yearReturnGbp": -0.03138207783137692,
+    "currencyWeekVsUsd": -0.009310231451425288,
+    "currency": "BRL",
+    "valueScore": 88.6,
+    "rotation": "Improving",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Metals falling",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "China",
+    "index": "Shanghai Composite",
+    "score": 10,
+    "signal": "Avoid",
+    "scoreChangeWeek": -2.9,
+    "signalWeekAgo": "Avoid",
+    "weekReturnUsd": -0.029381155014617688,
+    "weekReturnGbp": -0.02051371387262446,
+    "weekReturnLocalIndex": 0.0033833309944759637,
+    "yearReturnGbp": -0.21937520510987496,
+    "currencyWeekVsUsd": -0.0007946809511829578,
+    "currency": "CNY",
+    "valueScore": 63.4,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Malaysia",
+    "index": "FTSE Bursa Malaysia KLCI",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": -5.9,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.02139855080861164,
+    "weekReturnGbp": -0.012458181685338854,
+    "weekReturnLocalIndex": -0.004297645589303123,
+    "yearReturnGbp": 0.011211495895540713,
+    "currencyWeekVsUsd": -0.016642798211535803,
+    "currency": "MYR",
+    "valueScore": 93.1,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Turkey",
+    "index": "BIST 100",
+    "score": 9,
+    "signal": "Avoid",
+    "scoreChangeWeek": 0.1,
+    "signalWeekAgo": "Avoid",
+    "weekReturnUsd": -0.018175668162671688,
+    "weekReturnGbp": -0.0092058552239217,
+    "weekReturnLocalIndex": -0.004968570647718051,
+    "yearReturnGbp": -0.10357415590048269,
+    "currencyWeekVsUsd": -0.003701368486136669,
+    "currency": "TRY",
+    "valueScore": 59.4,
+    "rotation": "Lagging",
+    "flags": [
+     "Big fall this year",
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Vietnam",
+    "index": "Vietnam equities (via VNM)",
+    "score": 16,
+    "signal": "Avoid",
+    "scoreChangeWeek": -6.6,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.017945535281583047,
+    "weekReturnGbp": -0.008973619880276895,
+    "weekReturnLocalIndex": -0.008514770238014169,
+    "yearReturnGbp": -0.13400718512048226,
+    "currencyWeekVsUsd": -0.009511755455835491,
+    "currency": "VND",
+    "valueScore": 38.9,
+    "rotation": "Lagging",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   }
+  ],
+  "biggestCurrencyMoves": [
+   {
+    "name": "Switzerland",
+    "index": "SMI",
+    "score": 85,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": 3.0,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": -0.0067155831250134135,
+    "weekReturnGbp": 0.002358927584729331,
+    "weekReturnLocalIndex": 0.019855569525123906,
+    "yearReturnGbp": 0.13440334518589303,
+    "currencyWeekVsUsd": -0.020769755008270385,
+    "currency": "CHF",
+    "valueScore": 12.6,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [
+     "Investors nervous"
+    ],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Malaysia",
+    "index": "FTSE Bursa Malaysia KLCI",
+    "score": 34,
+    "signal": "Underweight",
+    "scoreChangeWeek": -5.9,
+    "signalWeekAgo": "Underweight",
+    "weekReturnUsd": -0.02139855080861164,
+    "weekReturnGbp": -0.012458181685338854,
+    "weekReturnLocalIndex": -0.004297645589303123,
+    "yearReturnGbp": 0.011211495895540713,
+    "currencyWeekVsUsd": -0.016642798211535803,
+    "currency": "MYR",
+    "valueScore": 93.1,
+    "rotation": "Leading",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "New Zealand",
+    "index": "S&P/NZX 50",
+    "score": 44,
+    "signal": "Neutral",
+    "scoreChangeWeek": -3.4,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": -0.008146350136977176,
+    "weekReturnGbp": 0.0009150892808451605,
+    "weekReturnLocalIndex": 0.012788729396277843,
+    "yearReturnGbp": -0.0038614544474568913,
+    "currencyWeekVsUsd": -0.014867619610120175,
+    "currency": "NZD",
+    "valueScore": 17.7,
+    "rotation": "Weakening",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Germany",
+    "index": "DAX",
+    "score": 46,
+    "signal": "Neutral",
+    "scoreChangeWeek": 2.7,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.0004935721127934389,
+    "weekReturnGbp": 0.00963394467972667,
+    "weekReturnLocalIndex": 0.018702302295078743,
+    "yearReturnGbp": 0.027787631483440434,
+    "currencyWeekVsUsd": -0.012995429800164549,
+    "currency": "EUR",
+    "valueScore": 30.3,
+    "rotation": "Weakening",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   }
+  ],
+  "cheapWithHoldingUp": [
+   {
+    "name": "Mexico",
+    "index": "S&P/BMV IPC",
+    "score": 57,
+    "signal": "Neutral",
+    "scoreChangeWeek": -2.1,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": -0.015319985134265912,
+    "weekReturnGbp": -0.006324083065570196,
+    "weekReturnLocalIndex": -0.0014264001180086527,
+    "yearReturnGbp": 0.11716439813487955,
+    "currencyWeekVsUsd": -0.0025464657897593668,
+    "currency": "MXN",
+    "valueScore": 73.7,
+    "rotation": "Weakening",
+    "flags": [
+     "Downtrend"
+    ],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Sweden",
+    "index": "OMX Stockholm 30",
+    "score": 76,
+    "signal": "Overweight",
+    "scoreChangeWeek": 2.0,
+    "signalWeekAgo": "Overweight",
+    "weekReturnUsd": 0.0015622127896424143,
+    "weekReturnGbp": 0.010712348311779918,
+    "weekReturnLocalIndex": 0.01865550118017323,
+    "yearReturnGbp": 0.13248097565215677,
+    "currencyWeekVsUsd": -0.009833706750832283,
+    "currency": "SEK",
+    "valueScore": 62.3,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Norway",
+    "index": "Oslo B\u00f8rs Benchmark",
+    "score": 80,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": -1.4,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": 0.00342266463230656,
+    "weekReturnGbp": 0.012589796988265567,
+    "weekReturnLocalIndex": 0.0261052505634376,
+    "yearReturnGbp": 0.3249654018703738,
+    "currencyWeekVsUsd": -0.010469222836171577,
+    "currency": "NOK",
+    "valueScore": 81.7,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   },
+   {
+    "name": "Poland",
+    "index": "MSCI Poland (via EPOL)",
+    "score": 87,
+    "signal": "Strong overweight",
+    "scoreChangeWeek": -1.5,
+    "signalWeekAgo": "Strong overweight",
+    "weekReturnUsd": 0.009748994214081153,
+    "weekReturnGbp": 0.018973923052666875,
+    "weekReturnLocalIndex": 0.01655870482600008,
+    "yearReturnGbp": 0.30643148406929677,
+    "currencyWeekVsUsd": -0.006698787369180281,
+    "currency": "PLN",
+    "valueScore": 68.0,
+    "rotation": "Lagging",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": [
+     "Strong dollar",
+     "Investors nervous"
+    ]
+   },
+   {
+    "name": "Hong Kong",
+    "index": "Hang Seng",
+    "score": 68,
+    "signal": "Overweight",
+    "scoreChangeWeek": 10.4,
+    "signalWeekAgo": "Neutral",
+    "weekReturnUsd": 0.008028542510861936,
+    "weekReturnGbp": 0.01723775353777035,
+    "weekReturnLocalIndex": -0.018605587982225336,
+    "yearReturnGbp": 0.08519244033395035,
+    "currencyWeekVsUsd": -0.000913922216365548,
+    "currency": "HKD",
+    "valueScore": 78.9,
+    "rotation": "Weakening",
+    "flags": [],
+    "conditionsHelping": [],
+    "conditionsHurting": []
+   }
+  ]
+ },
+ "practicePortfolios": {
+  "sectors": {
+   "started": "2026-09-29",
+   "holdings": [
+    {
+     "name": "Cybersecurity (Themes & Industries)",
+     "sinceStartGbp": 0.10473450632477865
+    },
+    {
+     "name": "Health Care (Global)",
+     "sinceStartGbp": 0.03143647553420692
+    },
+    {
+     "name": "Biotech (Themes & Industries)",
+     "sinceStartGbp": 0.02990146168818697
+    },
+    {
+     "name": "Health Care (United States)",
+     "sinceStartGbp": 0.02953404437964946
+    },
+    {
+     "name": "Health Care (Europe)",
+     "sinceStartGbp": 0.028461593577480793
+    },
+    {
+     "name": "Consumer Staples (United States)",
+     "sinceStartGbp": 0.0273359140389704
+    },
+    {
+     "name": "Food & Beverage (Europe)",
+     "sinceStartGbp": 0.0260743245466748
+    },
+    {
+     "name": "Consumer Staples (Global)",
+     "sinceStartGbp": 0.02397970780016001
+    },
+    {
+     "name": "Utilities (Europe)",
+     "sinceStartGbp": 0.018109848215180246
+    },
+    {
+     "name": "Chemicals (Europe)",
+     "sinceStartGbp": 0.016348367107601236
+    },
+    {
+     "name": "Pharmaceuticals (Japan)",
+     "sinceStartGbp": 0.012622156789898531
+    },
+    {
+     "name": "Oil & Gas (Europe)",
+     "sinceStartGbp": 0.0035839050921624427
+    },
+    {
+     "name": "Energy (Global)",
+     "sinceStartGbp": 0.0016049533075579436
+    },
+    {
+     "name": "Energy (United States)",
+     "sinceStartGbp": 0.0011781891983810855
+    },
+    {
+     "name": "Transportation & Logistics (Japan)",
+     "sinceStartGbp": 0.00044479813922970735
+    },
+    {
+     "name": "Insurance (Europe)",
+     "sinceStartGbp": -0.005685476405890677
+    },
+    {
+     "name": "Financials ex Banks (Japan)",
+     "sinceStartGbp": -0.022689472854073522
+    }
+   ],
+   "bottomHoldings": [
+    {
+     "name": "Gold Miners (Themes & Industries)",
+     "sinceStartGbp": 0.06469140619410196
+    },
+    {
+     "name": "Gold Miners (Canada)",
+     "sinceStartGbp": 0.06327323686693154
+    },
+    {
+     "name": "Materials (Canada)",
+     "sinceStartGbp": 0.048689776873994894
+    },
+    {
+     "name": "Copper Miners (Themes & Industries)",
+     "sinceStartGbp": 0.007690985936447792
+    },
+    {
+     "name": "Machinery (Japan)",
+     "sinceStartGbp": 0.005390086746209999
+    },
+    {
+     "name": "Steel & Nonferrous (Japan)",
+     "sinceStartGbp": -0.0016810473669217618
+    },
+    {
+     "name": "Automobiles & Parts (Europe)",
+     "sinceStartGbp": -0.004183323488461399
+    },
+    {
+     "name": "Uranium & Nuclear (Themes & Industries)",
+     "sinceStartGbp": -0.007812083273843307
+    },
+    {
+     "name": "Solar (Themes & Industries)",
+     "sinceStartGbp": -0.008378335429881756
+    },
+    {
+     "name": "Construction & Materials (Japan)",
+     "sinceStartGbp": -0.009742785434071255
+    },
+    {
+     "name": "Clean Energy (Themes & Industries)",
+     "sinceStartGbp": -0.01031001751604621
+    },
+    {
+     "name": "Lithium & Batteries (Themes & Industries)",
+     "sinceStartGbp": -0.014868087829235432
+    },
+    {
+     "name": "Technology (Canada)",
+     "sinceStartGbp": -0.01712552465467454
+    },
+    {
+     "name": "Communication Services (Global)",
+     "sinceStartGbp": -0.018590615479986528
+    },
+    {
+     "name": "Communication Services (United States)",
+     "sinceStartGbp": -0.02185279531373152
+    },
+    {
+     "name": "Robotics & AI (Themes & Industries)",
+     "sinceStartGbp": -0.023900823523281156
+    },
+    {
+     "name": "China Internet (Themes & Industries)",
+     "sinceStartGbp": -0.026480806794561662
+    }
+   ],
+   "valueGbp": {
+    "top": 9764.69,
+    "bottom": 10126.47,
+    "mkt": 9813.26,
+    "world": 9671.67
+   },
+   "startValue": 10000,
+   "nextPicks": "2027-01-01"
+  },
+  "countries": {
+   "started": "2026-09-29",
+   "holdings": [
+    {
+     "name": "United Kingdom",
+     "sinceStartGbp": 0.023153139543169
+    },
+    {
+     "name": "Canada",
+     "sinceStartGbp": 0.02069302111915272
+    },
+    {
+     "name": "Switzerland",
+     "sinceStartGbp": 0.012159161230599791
+    },
+    {
+     "name": "Sweden",
+     "sinceStartGbp": 0.0054149478136098494
+    },
+    {
+     "name": "Norway",
+     "sinceStartGbp": -0.0013506778246304973
+    },
+    {
+     "name": "Spain",
+     "sinceStartGbp": -0.0013939452414730713
+    },
+    {
+     "name": "Poland",
+     "sinceStartGbp": -0.010054915232635908
+    }
+   ],
+   "bottomHoldings": [
+    {
+     "name": "Chile",
+     "sinceStartGbp": -0.0067870624005580416
+    },
+    {
+     "name": "Philippines",
+     "sinceStartGbp": -0.007981629726524941
+    },
+    {
+     "name": "Argentina",
+     "sinceStartGbp": -0.017244333327474437
+    },
+    {
+     "name": "Indonesia",
+     "sinceStartGbp": -0.018755655915029923
+    },
+    {
+     "name": "China",
+     "sinceStartGbp": -0.019737702858338868
+    },
+    {
+     "name": "Turkey",
+     "sinceStartGbp": -0.02341018685878582
+    },
+    {
+     "name": "Vietnam",
+     "sinceStartGbp": -0.02781209769944748
+    }
+   ],
+   "valueGbp": {
+    "top": 9099.48,
+    "bottom": 9306.51,
+    "mkt": 9671.67,
+    "world": 9671.67
+   },
+   "startValue": 10000,
+   "nextPicks": "2027-01-01"
+  }
+ },
+ "scoreTestOnThePast": {
+  "sectors": {
+   "topVsLowestGroupPerYear": 0.049290528386617516,
+   "reliabilityT": 1.0794625351358427,
+   "topAfterCostsPerYear": 0.0021139208003243064
+  },
+  "countries": {
+   "topVsLowestGroupPerYear": -0.013996395402686612,
+   "reliabilityT": -0.3286894897992071,
+   "topAfterCostsPerYear": -0.03239502137519963
+  }
+ }
+}
