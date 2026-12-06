@@ -1,5 +1,5 @@
 {
- "generated": 1795968712.7303412,
+ "generated": 1796573979.959148,
  "indices": {
   "eu-resources": {
    "kind": "fund",
@@ -59,7 +59,7 @@
      "w": 0.02704
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.842920297
   },
   "eu-autos": {
@@ -120,7 +120,7 @@
      "w": 0.02396
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.941642109
   },
   "eu-banks": {
@@ -181,7 +181,7 @@
      "w": 0.02992
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.5698507
   },
   "eu-chem": {
@@ -242,7 +242,7 @@
      "w": 0.02654
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.853929688
   },
   "eu-build": {
@@ -303,7 +303,7 @@
      "w": 0.03584
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.727057308
   },
   "eu-travel": {
@@ -364,7 +364,7 @@
      "w": 0.03662
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.908557094
   },
   "eu-energy": {
@@ -425,7 +425,7 @@
      "w": 0.01374
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.879462003
   },
   "us-chips": {
@@ -436,58 +436,58 @@
    "differs": "",
    "top": [
     {
-     "sym": "NVDA",
-     "name": "NVIDIA",
-     "w": 0.12015
-    },
-    {
      "sym": "AVGO",
      "name": "Broadcom",
-     "w": 0.09511
+     "w": 0.10711
+    },
+    {
+     "sym": "NVDA",
+     "name": "NVIDIA",
+     "w": 0.10141
     },
     {
      "sym": "MU",
      "name": "Micron Technology",
-     "w": 0.07974
+     "w": 0.07048
     },
     {
      "sym": "TXN",
      "name": "Texas Instruments",
-     "w": 0.04982
-    },
-    {
-     "sym": "ADI",
-     "name": "Analog Devices",
-     "w": 0.04977
-    },
-    {
-     "sym": "AMD",
-     "name": "Advanced Micro Devices",
-     "w": 0.04634
-    },
-    {
-     "sym": "TSM",
-     "name": "TSMC",
-     "w": 0.04225
+     "w": 0.05334
     },
     {
      "sym": "QCOM",
      "name": "Qualcomm",
-     "w": 0.04177
+     "w": 0.04899
     },
     {
-     "sym": "MRVL",
-     "name": "Marvell Technology",
-     "w": 0.04009
+     "sym": "ADI",
+     "name": "Analog Devices",
+     "w": 0.04741
+    },
+    {
+     "sym": "AMD",
+     "name": "Advanced Micro Devices",
+     "w": 0.04444
+    },
+    {
+     "sym": "TSM",
+     "name": "TSMC",
+     "w": 0.04304
+    },
+    {
+     "sym": "KLAC",
+     "name": "KLA",
+     "w": 0.0407
     },
     {
      "sym": "ASML",
      "name": "ASML Holding",
-     "w": 0.03989
+     "w": 0.03798
     }
    ],
-   "asOf": "2026-11-29",
-   "topShare": 0.604929396
+   "asOf": "2026-12-06",
+   "topShare": 0.5949025
   },
   "us-banks": {
    "kind": "fund",
@@ -499,56 +499,56 @@
     {
      "sym": "WFC",
      "name": "Wells Fargo",
-     "w": 0.08297
+     "w": 0.08433
     },
     {
      "sym": "JPM",
      "name": "JPMorgan Chase",
-     "w": 0.0814
+     "w": 0.08097
     },
     {
      "sym": "GS",
      "name": "Goldman Sachs Group",
-     "w": 0.07493
+     "w": 0.07241
     },
     {
      "sym": "MS",
      "name": "Morgan Stanley",
-     "w": 0.07424
+     "w": 0.07212
     },
     {
      "sym": "BAC",
      "name": "Bank of America",
-     "w": 0.06939
-    },
-    {
-     "sym": "FITB",
-     "name": "Fifth Third Bancorp",
-     "w": 0.04305
+     "w": 0.07029
     },
     {
      "sym": "TFC",
      "name": "Truist Financial",
-     "w": 0.04229
+     "w": 0.0432
+    },
+    {
+     "sym": "FITB",
+     "name": "Fifth Third Bancorp",
+     "w": 0.04275
     },
     {
      "sym": "USB",
      "name": "U.S. Bancorp",
-     "w": 0.04148
+     "w": 0.04265
     },
     {
-     "sym": "COF",
-     "name": "Capital One Financial",
-     "w": 0.04103
+     "sym": "BNY",
+     "name": "Bank of New York Mellon",
+     "w": 0.04115
     },
     {
      "sym": "PNC",
      "name": "PNC Financial Services Group",
-     "w": 0.04087
+     "w": 0.0411
     }
    ],
-   "asOf": "2026-11-29",
-   "topShare": 0.591631297
+   "asOf": "2026-12-06",
+   "topShare": 0.590977283
   },
   "uk-mining": {
    "kind": "lse",
@@ -1060,7 +1060,7 @@
    "basis": "estimated",
    "index": "HGX",
    "count": 20,
-   "membersAsOf": "2026-11-27",
+   "membersAsOf": "2026-12-04",
    "caps": [
     0.15,
     2,
@@ -1095,38 +1095,38 @@
     {
      "sym": "WY",
      "name": "Weyerhaeuser",
-     "w": 0.0773
+     "w": 0.07643
     },
     {
      "sym": "TOL",
      "name": "Toll Brothers",
-     "w": 0.07337
+     "w": 0.07042
     },
     {
      "sym": "LII",
      "name": "Lennox International",
-     "w": 0.06168
+     "w": 0.06612
     },
     {
      "sym": "OC",
      "name": "Owens Corning",
-     "w": 0.04937
+     "w": 0.04984
     },
     {
      "sym": "AWI",
      "name": "Armstrong World Industries",
-     "w": 0.04001
+     "w": 0.04052
     }
    ],
-   "asOf": "2026-11-29",
-   "topShare": 0.8417289212108554
+   "asOf": "2026-12-06",
+   "topShare": 0.8433311291583946
   },
   "us-oilserv": {
    "kind": "capped",
    "basis": "estimated",
    "index": "OSX",
    "count": 15,
-   "membersAsOf": "2026-11-27",
+   "membersAsOf": "2026-12-04",
    "caps": [
     0.15,
     2,
@@ -1144,6 +1144,11 @@
      "w": 0.15
     },
     {
+     "sym": "RIG",
+     "name": "Transocean",
+     "w": 0.08
+    },
+    {
      "sym": "NOV",
      "name": "NOV",
      "w": 0.08
@@ -1154,11 +1159,6 @@
      "w": 0.08
     },
     {
-     "sym": "RIG",
-     "name": "Transocean",
-     "w": 0.08
-    },
-    {
      "sym": "WHD",
      "name": "Cactus",
      "w": 0.08
@@ -1166,33 +1166,33 @@
     {
      "sym": "GLNG",
      "name": "Golar LNG",
-     "w": 0.07065
+     "w": 0.07161
     },
     {
      "sym": "TDW",
      "name": "Tidewater",
-     "w": 0.06645
+     "w": 0.06531
     },
     {
      "sym": "HP",
      "name": "Helmerich & Payne",
-     "w": 0.06194
+     "w": 0.06103
     },
     {
      "sym": "USAC",
      "name": "USA Compression Partners, LP",
-     "w": 0.05938
+     "w": 0.05941
     }
    ],
-   "asOf": "2026-11-29",
-   "topShare": 0.8784085926410249
+   "asOf": "2026-12-06",
+   "topShare": 0.8773564773866316
   },
   "us-gold": {
    "kind": "capped",
    "basis": "estimated",
    "index": "XAU",
    "count": 30,
-   "membersAsOf": "2026-11-27",
+   "membersAsOf": "2026-12-04",
    "caps": [
     0.08,
     5,
@@ -1215,13 +1215,13 @@
      "w": 0.08
     },
     {
-     "sym": "B",
-     "name": "Barrick Mining",
+     "sym": "WPM",
+     "name": "Wheaton Precious Metals",
      "w": 0.08
     },
     {
-     "sym": "WPM",
-     "name": "Wheaton Precious Metals",
+     "sym": "B",
+     "name": "Barrick Mining",
      "w": 0.08
     },
     {
@@ -1250,7 +1250,7 @@
      "w": 0.04
     }
    ],
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-06",
    "topShare": 0.6
   },
   "us-transport": {
@@ -1261,56 +1261,56 @@
     {
      "sym": "NSC",
      "name": "Norfolk Southern",
-     "w": 0.1018
+     "w": 0.10193
     },
     {
      "sym": "FDX",
      "name": "FedEx",
-     "w": 0.09689
+     "w": 0.09753
     },
     {
      "sym": "UNP",
      "name": "Union Pacific",
-     "w": 0.09262
+     "w": 0.0909
     },
     {
      "sym": "R",
      "name": "Ryder",
-     "w": 0.08817
+     "w": 0.09071
     },
     {
      "sym": "JBHT",
      "name": "J.B. Hunt",
-     "w": 0.072
+     "w": 0.07129
     },
     {
      "sym": "EXPD",
      "name": "Expeditors International",
-     "w": 0.06202
+     "w": 0.06225
     },
     {
      "sym": "MATX",
      "name": "Matson",
-     "w": 0.058
+     "w": 0.06148
     },
     {
      "sym": "ODFL",
      "name": "Old Dominion Freight Line",
-     "w": 0.05473
+     "w": 0.05471
     },
     {
      "sym": "LSTR",
      "name": "Landstar System",
-     "w": 0.04784
+     "w": 0.04788
     },
     {
      "sym": "CHRW",
      "name": "C.H. Robinson",
-     "w": 0.0457
+     "w": 0.04424
     }
    ],
-   "asOf": "2026-11-29",
-   "topShare": 0.7197692857809148
+   "asOf": "2026-12-06",
+   "topShare": 0.722916641603407
   }
  },
  "errors": [
