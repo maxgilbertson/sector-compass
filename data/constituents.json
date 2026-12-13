@@ -1,5 +1,5 @@
 {
- "generated": 1796573979.959148,
+ "generated": 1797202041.732381,
  "indices": {
   "eu-resources": {
    "kind": "fund",
@@ -11,56 +11,56 @@
     {
      "sym": "RIO.L",
      "name": "Rio Tinto",
-     "w": 0.25361
+     "w": 0.25558
     },
     {
      "sym": "AAL.L",
      "name": "Anglo American",
-     "w": 0.15902
+     "w": 0.15151
     },
     {
      "sym": "GLEN.L",
      "name": "Glencore",
-     "w": 0.1515
+     "w": 0.14385
     },
     {
      "sym": "MT.AS",
      "name": "ArcelorMittal",
-     "w": 0.07609
+     "w": 0.08201
     },
     {
      "sym": "ANTO.L",
      "name": "Antofagasta",
-     "w": 0.047
+     "w": 0.04309
     },
     {
      "sym": "BOL.ST",
      "name": "Boliden",
-     "w": 0.04182
+     "w": 0.04157
+    },
+    {
+     "sym": "UPM.HE",
+     "name": "UPM-Kymmene",
+     "w": 0.03962
     },
     {
      "sym": "EDV.L",
      "name": "Endeavour Mining",
-     "w": 0.03146
-    },
-    {
-     "sym": "KGH.WA",
-     "name": "KGHM Polska Miedz",
-     "w": 0.02818
-    },
-    {
-     "sym": "SKF-B.ST",
-     "name": "Ab Skf",
-     "w": 0.0272
+     "w": 0.03053
     },
     {
      "sym": "NHY.OL",
      "name": "Norsk Hydro",
-     "w": 0.02704
+     "w": 0.02767
+    },
+    {
+     "sym": "SKF-B.ST",
+     "name": "Ab Skf",
+     "w": 0.027
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.842920297
+   "asOf": "2026-12-13",
+   "topShare": 0.842428501
   },
   "eu-autos": {
    "kind": "fund",
@@ -72,56 +72,56 @@
     {
      "sym": "RACE.MI",
      "name": "Ferrari",
-     "w": 0.26827
-    },
-    {
-     "sym": "MBG.DE",
-     "name": "Mercedes-Benz Group",
-     "w": 0.13846
+     "w": 0.28059
     },
     {
      "sym": "ML.PA",
      "name": "Michelin",
-     "w": 0.13729
+     "w": 0.13484
+    },
+    {
+     "sym": "MBG.DE",
+     "name": "Mercedes-Benz Group",
+     "w": 0.13156
     },
     {
      "sym": "BMW.DE",
      "name": "BMW",
-     "w": 0.121
+     "w": 0.12315
     },
     {
      "sym": "VOW3.DE",
      "name": "Volkswagen",
-     "w": 0.08769
-    },
-    {
-     "sym": "STLAM.MI",
-     "name": "Stellantis",
-     "w": 0.05263
+     "w": 0.08714
     },
     {
      "sym": "CON.DE",
      "name": "Continental",
-     "w": 0.04504
+     "w": 0.04791
+    },
+    {
+     "sym": "STLAM.MI",
+     "name": "Stellantis",
+     "w": 0.04378
     },
     {
      "sym": "RNO.PA",
      "name": "Renault",
-     "w": 0.03584
+     "w": 0.03815
     },
     {
      "sym": "P911.DE",
      "name": "Dr. Ing. h.c. F. Porsche",
-     "w": 0.03146
+     "w": 0.0307
     },
     {
      "sym": "DIE.BR",
      "name": "D'Ieteren Group",
-     "w": 0.02396
+     "w": 0.02568
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.941642109
+   "asOf": "2026-12-13",
+   "topShare": 0.943508396
   },
   "eu-banks": {
    "kind": "fund",
@@ -133,47 +133,47 @@
     {
      "sym": "HSBA.L",
      "name": "HSBC Holdings",
-     "w": 0.13707
+     "w": 0.13315
     },
     {
      "sym": "SAN.MC",
      "name": "Banco Santander",
-     "w": 0.07913
+     "w": 0.08375
     },
     {
      "sym": "BBVA.MC",
      "name": "BBVA",
-     "w": 0.0612
+     "w": 0.06355
     },
     {
      "sym": "UCG.MI",
      "name": "UniCredit",
-     "w": 0.05736
-    },
-    {
-     "sym": "ISP.MI",
-     "name": "Intesa Sanpaolo",
-     "w": 0.04773
+     "w": 0.0591
     },
     {
      "sym": "BNP.PA",
      "name": "BNP Paribas",
-     "w": 0.04631
+     "w": 0.04875
+    },
+    {
+     "sym": "ISP.MI",
+     "name": "Intesa Sanpaolo",
+     "w": 0.04558
     },
     {
      "sym": "INGA.AS",
      "name": "ING Groep",
-     "w": 0.04227
-    },
-    {
-     "sym": "BARC.L",
-     "name": "Barclays",
-     "w": 0.03487
+     "w": 0.04057
     },
     {
      "sym": "LLOY.L",
      "name": "Lloyds Banking Group",
-     "w": 0.03399
+     "w": 0.03432
+    },
+    {
+     "sym": "BARC.L",
+     "name": "Barclays",
+     "w": 0.03407
     },
     {
      "sym": "DBK.DE",
@@ -181,8 +181,8 @@
      "w": 0.02992
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.5698507
+   "asOf": "2026-12-13",
+   "topShare": 0.57274449
   },
   "eu-chem": {
    "kind": "fund",
@@ -194,56 +194,56 @@
     {
      "sym": "AI.PA",
      "name": "Air Liquide",
-     "w": 0.30307
+     "w": 0.31537
     },
     {
      "sym": "GIVN.SW",
      "name": "Givaudan",
-     "w": 0.1454
+     "w": 0.14692
     },
     {
      "sym": "BAS.DE",
      "name": "BASF",
-     "w": 0.14003
-    },
-    {
-     "sym": "SY1.DE",
-     "name": "Symrise",
-     "w": 0.05423
+     "w": 0.13083
     },
     {
      "sym": "HEN3.DE",
      "name": "Henkel",
-     "w": 0.05329
+     "w": 0.05753
+    },
+    {
+     "sym": "SY1.DE",
+     "name": "Symrise",
+     "w": 0.05564
     },
     {
      "sym": "AKZA.AS",
      "name": "Akzo Nobel",
-     "w": 0.04454
+     "w": 0.04698
     },
     {
      "sym": "BNR.DE",
      "name": "Brenntag",
-     "w": 0.03205
-    },
-    {
-     "sym": "EMSN.SW",
-     "name": "Ems-Chemie Holding",
-     "w": 0.02741
-    },
-    {
-     "sym": "YAR.OL",
-     "name": "Yara International",
-     "w": 0.02736
+     "w": 0.0281
     },
     {
      "sym": "IMCD.AS",
      "name": "IMCD",
-     "w": 0.02654
+     "w": 0.02746
+    },
+    {
+     "sym": "CRDA.L",
+     "name": "Croda International",
+     "w": 0.02636
+    },
+    {
+     "sym": "EMSN.SW",
+     "name": "Ems-Chemie Holding",
+     "w": 0.0259
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.853929688
+   "asOf": "2026-12-13",
+   "topShare": 0.8610997
   },
   "eu-build": {
    "kind": "fund",
@@ -255,56 +255,56 @@
     {
      "sym": "DG.PA",
      "name": "Vinci",
-     "w": 0.14613
+     "w": 0.14766
     },
     {
      "sym": "HOLN.SW",
      "name": "Holcim",
-     "w": 0.09756
-    },
-    {
-     "sym": "ASSA-B.ST",
-     "name": "Assa Abloy",
-     "w": 0.08699
+     "w": 0.10319
     },
     {
      "sym": "SGO.PA",
      "name": "Saint-Gobain",
-     "w": 0.08168
+     "w": 0.08417
+    },
+    {
+     "sym": "ASSA-B.ST",
+     "name": "Assa Abloy",
+     "w": 0.08202
     },
     {
      "sym": "SIKA.SW",
      "name": "Sika",
-     "w": 0.07607
+     "w": 0.07873
     },
     {
      "sym": "FER",
      "name": "Ferrovial",
-     "w": 0.05982
-    },
-    {
-     "sym": "GEBN.SW",
-     "name": "Geberit",
-     "w": 0.05159
+     "w": 0.06194
     },
     {
      "sym": "HEI.DE",
      "name": "Heidelberg Materials",
-     "w": 0.04598
+     "w": 0.05351
+    },
+    {
+     "sym": "GEBN.SW",
+     "name": "Geberit",
+     "w": 0.04978
     },
     {
      "sym": "ACS.MC",
      "name": "ACS, Actividades de Construcción y Servicios",
-     "w": 0.0454
+     "w": 0.04003
     },
     {
      "sym": "KRX.IR",
      "name": "Kingspan Group",
-     "w": 0.03584
+     "w": 0.0322
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.727057308
+   "asOf": "2026-12-13",
+   "topShare": 0.733220498
   },
   "eu-travel": {
    "kind": "fund",
@@ -316,56 +316,56 @@
     {
      "sym": "IHG.L",
      "name": "InterContinental Hotels Group",
-     "w": 0.22347
+     "w": 0.22454
     },
     {
      "sym": "RYA.IR",
      "name": "Ryanair Holdings",
-     "w": 0.14725
+     "w": 0.15017
     },
     {
      "sym": "IAG.L",
      "name": "IAG (British Airways)",
-     "w": 0.11404
+     "w": 0.11753
     },
     {
      "sym": "AC.PA",
      "name": "Accor",
-     "w": 0.09446
+     "w": 0.09332
     },
     {
      "sym": "EVO.ST",
      "name": "Evolution",
-     "w": 0.08069
+     "w": 0.08052
     },
     {
      "sym": "LTMC.MI",
      "name": "Lottomatica Group",
-     "w": 0.0617
+     "w": 0.06059
     },
     {
      "sym": "WTB.L",
      "name": "Whitbread",
-     "w": 0.05644
-    },
-    {
-     "sym": "SW.PA",
-     "name": "Sodexo",
-     "w": 0.04975
+     "w": 0.05324
     },
     {
      "sym": "LHA.DE",
      "name": "Deutsche Lufthansa",
-     "w": 0.04413
+     "w": 0.05039
+    },
+    {
+     "sym": "SW.PA",
+     "name": "Sodexo",
+     "w": 0.04921
     },
     {
      "sym": "ENT.L",
      "name": "Entain",
-     "w": 0.03662
+     "w": 0.03464
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.908557094
+   "asOf": "2026-12-13",
+   "topShare": 0.914159977
   },
   "eu-energy": {
    "kind": "fund",
@@ -377,56 +377,56 @@
     {
      "sym": "SHEL.L",
      "name": "Shell",
-     "w": 0.29212
+     "w": 0.28808
     },
     {
      "sym": "TTE.PA",
      "name": "TotalEnergies",
-     "w": 0.15116
+     "w": 0.15195
     },
     {
      "sym": "BP.L",
      "name": "BP",
-     "w": 0.13449
+     "w": 0.13058
     },
     {
      "sym": "ENR.DE",
      "name": "Siemens Energy",
-     "w": 0.11185
+     "w": 0.11608
     },
     {
      "sym": "ENI.MI",
      "name": "Eni",
-     "w": 0.05957
+     "w": 0.05879
     },
     {
      "sym": "REP.MC",
      "name": "Repsol",
-     "w": 0.03628
+     "w": 0.03656
     },
     {
      "sym": "EQNR.OL",
      "name": "Equinor",
-     "w": 0.03198
+     "w": 0.02891
     },
     {
      "sym": "VWS.CO",
      "name": "Vestas Wind Systems A/S",
-     "w": 0.02731
+     "w": 0.02556
     },
     {
      "sym": "PKN.WA",
      "name": "Orlen",
-     "w": 0.02095
+     "w": 0.01863
     },
     {
      "sym": "SRG.MI",
      "name": "Snam",
-     "w": 0.01374
+     "w": 0.01484
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.879462003
+   "asOf": "2026-12-13",
+   "topShare": 0.8699703985
   },
   "us-chips": {
    "kind": "fund",
@@ -486,7 +486,7 @@
      "w": 0.03798
     }
    ],
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-13",
    "topShare": 0.5949025
   },
   "us-banks": {
@@ -547,7 +547,7 @@
      "w": 0.0411
     }
    ],
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-13",
    "topShare": 0.590977283
   },
   "uk-mining": {
@@ -1060,7 +1060,7 @@
    "basis": "estimated",
    "index": "HGX",
    "count": 20,
-   "membersAsOf": "2026-12-04",
+   "membersAsOf": "2026-12-11",
    "caps": [
     0.15,
     2,
@@ -1095,38 +1095,38 @@
     {
      "sym": "WY",
      "name": "Weyerhaeuser",
-     "w": 0.07643
+     "w": 0.07835
     },
     {
      "sym": "TOL",
      "name": "Toll Brothers",
-     "w": 0.07042
+     "w": 0.06676
     },
     {
      "sym": "LII",
      "name": "Lennox International",
-     "w": 0.06612
+     "w": 0.06576
     },
     {
      "sym": "OC",
      "name": "Owens Corning",
-     "w": 0.04984
+     "w": 0.054
     },
     {
      "sym": "AWI",
      "name": "Armstrong World Industries",
-     "w": 0.04052
+     "w": 0.04032
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.8433311291583946
+   "asOf": "2026-12-13",
+   "topShare": 0.8451872779451612
   },
   "us-oilserv": {
    "kind": "capped",
    "basis": "estimated",
    "index": "OSX",
    "count": 15,
-   "membersAsOf": "2026-12-04",
+   "membersAsOf": "2026-12-11",
    "caps": [
     0.15,
     2,
@@ -1166,33 +1166,33 @@
     {
      "sym": "GLNG",
      "name": "Golar LNG",
-     "w": 0.07161
+     "w": 0.07959
     },
     {
      "sym": "TDW",
      "name": "Tidewater",
-     "w": 0.06531
-    },
-    {
-     "sym": "HP",
-     "name": "Helmerich & Payne",
-     "w": 0.06103
+     "w": 0.0634
     },
     {
      "sym": "USAC",
      "name": "USA Compression Partners, LP",
-     "w": 0.05941
+     "w": 0.06087
+    },
+    {
+     "sym": "OII",
+     "name": "Oceaneering International",
+     "w": 0.05826
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.8773564773866316
+   "asOf": "2026-12-13",
+   "topShare": 0.8821198736051913
   },
   "us-gold": {
    "kind": "capped",
    "basis": "estimated",
    "index": "XAU",
    "count": 30,
-   "membersAsOf": "2026-12-04",
+   "membersAsOf": "2026-12-11",
    "caps": [
     0.08,
     5,
@@ -1250,7 +1250,7 @@
      "w": 0.04
     }
    ],
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-13",
    "topShare": 0.6
   },
   "us-transport": {
@@ -1261,56 +1261,56 @@
     {
      "sym": "NSC",
      "name": "Norfolk Southern",
-     "w": 0.10193
+     "w": 0.10168
     },
     {
      "sym": "FDX",
      "name": "FedEx",
-     "w": 0.09753
+     "w": 0.09442
     },
     {
      "sym": "UNP",
      "name": "Union Pacific",
-     "w": 0.0909
+     "w": 0.09091
     },
     {
      "sym": "R",
      "name": "Ryder",
-     "w": 0.09071
+     "w": 0.08829
     },
     {
      "sym": "JBHT",
      "name": "J.B. Hunt",
-     "w": 0.07129
+     "w": 0.07038
     },
     {
      "sym": "EXPD",
      "name": "Expeditors International",
-     "w": 0.06225
+     "w": 0.06383
     },
     {
      "sym": "MATX",
      "name": "Matson",
-     "w": 0.06148
+     "w": 0.06321
     },
     {
      "sym": "ODFL",
      "name": "Old Dominion Freight Line",
-     "w": 0.05471
+     "w": 0.05365
     },
     {
      "sym": "LSTR",
      "name": "Landstar System",
-     "w": 0.04788
+     "w": 0.04814
     },
     {
      "sym": "CHRW",
      "name": "C.H. Robinson",
-     "w": 0.04424
+     "w": 0.04534
     }
    ],
-   "asOf": "2026-12-06",
-   "topShare": 0.722916641603407
+   "asOf": "2026-12-13",
+   "topShare": 0.719835693781422
   }
  },
  "errors": [
