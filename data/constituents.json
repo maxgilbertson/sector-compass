@@ -1,5 +1,5 @@
 {
- "generated": 1797772412.9584284,
+ "generated": 1798381691.1696482,
  "indices": {
   "eu-resources": {
    "kind": "fund",
@@ -11,47 +11,47 @@
     {
      "sym": "RIO.L",
      "name": "Rio Tinto",
-     "w": 0.25558
+     "w": 0.25753
     },
     {
      "sym": "AAL.L",
      "name": "Anglo American",
-     "w": 0.15151
+     "w": 0.15236
     },
     {
      "sym": "GLEN.L",
      "name": "Glencore",
-     "w": 0.14385
+     "w": 0.14328
     },
     {
      "sym": "MT.AS",
      "name": "ArcelorMittal",
-     "w": 0.08201
+     "w": 0.08199
     },
     {
      "sym": "ANTO.L",
      "name": "Antofagasta",
-     "w": 0.04309
+     "w": 0.04395
     },
     {
      "sym": "BOL.ST",
      "name": "Boliden",
-     "w": 0.04157
+     "w": 0.04241
     },
     {
      "sym": "UPM.HE",
      "name": "UPM-Kymmene",
-     "w": 0.03962
+     "w": 0.03859
     },
     {
      "sym": "EDV.L",
      "name": "Endeavour Mining",
-     "w": 0.03053
+     "w": 0.03042
     },
     {
      "sym": "NHY.OL",
      "name": "Norsk Hydro",
-     "w": 0.02767
+     "w": 0.02771
     },
     {
      "sym": "SKF-B.ST",
@@ -59,8 +59,8 @@
      "w": 0.027
     }
    ],
-   "asOf": "2026-12-20",
-   "topShare": 0.842428501
+   "asOf": "2026-12-27",
+   "topShare": 0.845250896
   },
   "eu-autos": {
    "kind": "fund",
@@ -120,7 +120,7 @@
      "w": 0.02568
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.943508396
   },
   "eu-banks": {
@@ -181,7 +181,7 @@
      "w": 0.02992
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.57274449
   },
   "eu-chem": {
@@ -242,7 +242,7 @@
      "w": 0.0259
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.8610997
   },
   "eu-build": {
@@ -303,7 +303,7 @@
      "w": 0.0322
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.733220498
   },
   "eu-travel": {
@@ -364,7 +364,7 @@
      "w": 0.03464
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.914159977
   },
   "eu-energy": {
@@ -425,7 +425,7 @@
      "w": 0.01484
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.8699703985
   },
   "us-chips": {
@@ -486,7 +486,7 @@
      "w": 0.03798
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.5949025
   },
   "us-banks": {
@@ -547,7 +547,7 @@
      "w": 0.04109
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.5909472100000001
   },
   "uk-mining": {
@@ -1060,7 +1060,7 @@
    "basis": "estimated",
    "index": "HGX",
    "count": 20,
-   "membersAsOf": "2026-12-18",
+   "membersAsOf": "2026-12-24",
    "caps": [
     0.15,
     2,
@@ -1095,38 +1095,38 @@
     {
      "sym": "WY",
      "name": "Weyerhaeuser",
-     "w": 0.07661
+     "w": 0.07667
     },
     {
      "sym": "LII",
      "name": "Lennox International",
-     "w": 0.06629
+     "w": 0.06706
     },
     {
      "sym": "TOL",
      "name": "Toll Brothers",
-     "w": 0.0658
+     "w": 0.06531
     },
     {
      "sym": "OC",
      "name": "Owens Corning",
-     "w": 0.05615
+     "w": 0.05545
     },
     {
      "sym": "AWI",
      "name": "Armstrong World Industries",
-     "w": 0.04146
+     "w": 0.04125
     }
    ],
-   "asOf": "2026-12-20",
-   "topShare": 0.8463051498745158
+   "asOf": "2026-12-27",
+   "topShare": 0.8457346200069014
   },
   "us-oilserv": {
    "kind": "capped",
    "basis": "estimated",
    "index": "OSX",
    "count": 15,
-   "membersAsOf": "2026-12-18",
+   "membersAsOf": "2026-12-24",
    "caps": [
     0.15,
     2,
@@ -1159,40 +1159,40 @@
      "w": 0.08
     },
     {
-     "sym": "WHD",
-     "name": "Cactus",
+     "sym": "GLNG",
+     "name": "Golar LNG",
      "w": 0.08
     },
     {
-     "sym": "GLNG",
-     "name": "Golar LNG",
-     "w": 0.07824
+     "sym": "WHD",
+     "name": "Cactus",
+     "w": 0.07914
     },
     {
      "sym": "USAC",
      "name": "USA Compression Partners, LP",
-     "w": 0.06336
-    },
-    {
-     "sym": "TDW",
-     "name": "Tidewater",
-     "w": 0.0613
+     "w": 0.06258
     },
     {
      "sym": "HP",
      "name": "Helmerich & Payne",
-     "w": 0.05984
+     "w": 0.06113
+    },
+    {
+     "sym": "TDW",
+     "name": "Tidewater",
+     "w": 0.06053
     }
    ],
-   "asOf": "2026-12-20",
-   "topShare": 0.8827347951810417
+   "asOf": "2026-12-27",
+   "topShare": 0.8833817408867521
   },
   "us-gold": {
    "kind": "capped",
    "basis": "estimated",
    "index": "XAU",
    "count": 30,
-   "membersAsOf": "2026-12-18",
+   "membersAsOf": "2026-12-24",
    "caps": [
     0.08,
     5,
@@ -1240,17 +1240,17 @@
      "w": 0.04
     },
     {
-     "sym": "RGLD",
-     "name": "Royal Gold",
-     "w": 0.04
-    },
-    {
      "sym": "KGC",
      "name": "Kinross Gold",
      "w": 0.04
+    },
+    {
+     "sym": "RGLD",
+     "name": "Royal Gold",
+     "w": 0.04
     }
    ],
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-27",
    "topShare": 0.6
   },
   "us-transport": {
@@ -1261,56 +1261,56 @@
     {
      "sym": "NSC",
      "name": "Norfolk Southern",
-     "w": 0.10213
+     "w": 0.10387
     },
     {
      "sym": "FDX",
      "name": "FedEx",
-     "w": 0.09689
+     "w": 0.09733
     },
     {
      "sym": "UNP",
      "name": "Union Pacific",
-     "w": 0.0907
+     "w": 0.09064
     },
     {
      "sym": "R",
      "name": "Ryder",
-     "w": 0.08658
+     "w": 0.08622
     },
     {
      "sym": "JBHT",
      "name": "J.B. Hunt",
-     "w": 0.07101
+     "w": 0.07009
     },
     {
      "sym": "EXPD",
      "name": "Expeditors International",
-     "w": 0.06417
+     "w": 0.0634
     },
     {
      "sym": "MATX",
      "name": "Matson",
-     "w": 0.0622
+     "w": 0.06169
     },
     {
      "sym": "ODFL",
      "name": "Old Dominion Freight Line",
-     "w": 0.05435
+     "w": 0.0538
     },
     {
      "sym": "LSTR",
      "name": "Landstar System",
-     "w": 0.04675
+     "w": 0.04671
     },
     {
      "sym": "CHRW",
      "name": "C.H. Robinson",
-     "w": 0.04605
+     "w": 0.04603
     }
    ],
-   "asOf": "2026-12-20",
-   "topShare": 0.7208215238211667
+   "asOf": "2026-12-27",
+   "topShare": 0.7197664173368578
   }
  },
  "errors": [
