@@ -243,6 +243,66 @@
     "ID": 5.4,
     "AR": 5.0
    }
+  },
+  {
+   "date": "2027-01-01",
+   "ts": 1798771469,
+   "top": [
+    "NO",
+    "PL",
+    "BE",
+    "GB",
+    "CA",
+    "US",
+    "CH"
+   ],
+   "bottom": [
+    "BR",
+    "TR",
+    "CN",
+    "CL",
+    "VN",
+    "ID",
+    "AR"
+   ],
+   "scores": {
+    "NO": 88.0,
+    "PL": 82.9,
+    "BE": 82.7,
+    "GB": 79.7,
+    "CA": 78.1,
+    "US": 74.0,
+    "CH": 74.0,
+    "SE": 70.7,
+    "HK": 69.4,
+    "JP": 68.1,
+    "DK": 66.4,
+    "IN": 64.4,
+    "NZ": 63.4,
+    "TH": 62.3,
+    "AU": 62.0,
+    "ES": 61.0,
+    "MX": 58.1,
+    "NL": 52.1,
+    "IT": 52.0,
+    "TW": 51.3,
+    "KR": 49.3,
+    "DE": 44.7,
+    "MY": 44.3,
+    "FR": 37.9,
+    "IL": 35.9,
+    "SA": 32.1,
+    "SG": 32.0,
+    "PH": 29.1,
+    "ZA": 27.9,
+    "BR": 25.0,
+    "TR": 21.9,
+    "CN": 20.1,
+    "CL": 16.3,
+    "VN": 11.9,
+    "ID": 6.6,
+    "AR": 4.3
+   }
   }
  ],
  "rule": "Each month, hold the 20% of markets with the highest scores in equal amounts; compare with the lowest-scored 20% and with the same money in each holding's own market."
